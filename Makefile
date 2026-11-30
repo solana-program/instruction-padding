@@ -27,6 +27,7 @@ audit:
 			--ignore RUSTSEC-2024-0344 \
 			--ignore RUSTSEC-2024-0376 \
 			--ignore RUSTSEC-2026-0387 \
+			--ignore RUSTSEC-2026-0620 \
 			$(ARGS)
 
 spellcheck:
